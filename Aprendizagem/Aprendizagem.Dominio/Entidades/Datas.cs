@@ -53,14 +53,24 @@ namespace Aprendizagem.Dominio.Entidades
         public void OperacoesComDatas()
         {
             DateTime data = DateTime.Now;
+            Console.WriteLine($"Data atual: {data:dd/MM/yyyy HH:mm:ss}");
             
             // Adicionar tempo
             DateTime proxiaMes = data.AddMonths(1);
+            Console.WriteLine($"Próximo mês: {proxiaMes:dd/MM/yyyy HH:mm:ss}");
             DateTime proximaSemana = data.AddDays(7);
+            Console.WriteLine($"Próxima semana: {proximaSemana:dd/MM/yyyy HH:mm:ss}");
             DateTime proximaHora = data.AddHours(1);
+            Console.WriteLine($"Próxima hora: {proximaHora:dd/MM/yyyy HH:mm:ss}");
             
             // Comparar datas
             int comparacao = DateTime.Compare(data, proxiaMes); // -1, 0 ou 1
+            bool antes = data < proxiaMes; // true
+            bool depois = data > proxiaMes; // false
+
+            Console.WriteLine($"Comparação: {comparacao}");
+            Console.WriteLine($"Antes: {antes}");
+            Console.WriteLine($"Depois: {depois}");
         }
     }
 }

@@ -16,6 +16,8 @@ namespace Aprendizagem.Dominio.Entidades
         // Método que demonstra operações com strings
         public void DemonstraOperacoesComStrings()
         {
+            Console.WriteLine("Manipulando strings (cadeia de caracteres)");
+
             // Declaração e inicialização
             string saudacao = "Olá";
             string nome = "Mundo";

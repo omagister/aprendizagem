@@ -1,0 +1,12 @@
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/bin/Debug/net8.0/Aprendizagem.Dominio.deps.json
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/bin/Debug/net8.0/Aprendizagem.Dominio.dll
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/bin/Debug/net8.0/Aprendizagem.Dominio.pdb
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/obj/Debug/net8.0/Aprendizagem.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/obj/Debug/net8.0/Aprendizagem.Dominio.AssemblyInfoInputs.cache
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/obj/Debug/net8.0/Aprendizagem.Dominio.AssemblyInfo.cs
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/obj/Debug/net8.0/Aprendizagem.Dominio.csproj.CoreCompileInputs.cache
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/obj/Debug/net8.0/Aprendizagem.Dominio.sourcelink.json
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/obj/Debug/net8.0/Aprendizagem.Dominio.dll
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/obj/Debug/net8.0/refint/Aprendizagem.Dominio.dll
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/obj/Debug/net8.0/Aprendizagem.Dominio.pdb
+/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/obj/Debug/net8.0/ref/Aprendizagem.Dominio.dll

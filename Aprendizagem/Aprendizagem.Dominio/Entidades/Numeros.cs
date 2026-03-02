@@ -58,6 +58,13 @@ namespace Aprendizagem.Dominio.Entidades
             int multiplicacao = a * b;  // 30
             int divisao = a / b;        // 3
             int resto = a % b;          // 1
+
+            Console.WriteLine($"Operações com inteiros (a = {a}, b = {b}):");
+            Console.WriteLine($"Soma: {a} + {b} = {soma}");
+            Console.WriteLine($"Subtração: {a} - {b} = {subtracao}");
+            Console.WriteLine($"Multiplicação: {a} * {b} = {multiplicacao}");
+            Console.WriteLine($"Divisão: {a} / {b} = {divisao}");
+            Console.WriteLine($"Resto: {a} % {b} = {resto}");
         }
     }
 }
