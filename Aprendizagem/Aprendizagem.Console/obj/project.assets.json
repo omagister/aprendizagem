@@ -27,19 +27,19 @@
     ]
   },
   "packageFolders": {
-    "/home/renato/.nuget/packages/": {}
+    "C:\\Users\\prige\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Console/Aprendizagem.Console.csproj",
+      "projectUniqueName": "C:\\Users\\prige\\aprendizagem\\aprendizagem\\aprendizagem.console\\Aprendizagem.Console.csproj",
       "projectName": "Aprendizagem.Console",
-      "projectPath": "/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Console/Aprendizagem.Console.csproj",
-      "packagesPath": "/home/renato/.nuget/packages/",
-      "outputPath": "/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Console/obj/",
+      "projectPath": "C:\\Users\\prige\\aprendizagem\\aprendizagem\\aprendizagem.console\\Aprendizagem.Console.csproj",
+      "packagesPath": "C:\\Users\\prige\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\prige\\aprendizagem\\aprendizagem\\aprendizagem.console\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/renato/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\prige\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -51,8 +51,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/Aprendizagem.Dominio.csproj": {
-              "projectPath": "/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/Aprendizagem.Dominio.csproj"
+            "C:\\Users\\prige\\aprendizagem\\aprendizagem\\Aprendizagem.Dominio\\Aprendizagem.Dominio.csproj": {
+              "projectPath": "C:\\Users\\prige\\aprendizagem\\aprendizagem\\Aprendizagem.Dominio\\Aprendizagem.Dominio.csproj"
             }
           }
         }
@@ -87,7 +87,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/snap/dotnet-sdk/256/sdk/8.0.407/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.418/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

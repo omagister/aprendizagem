@@ -8,19 +8,19 @@
     "net8.0": []
   },
   "packageFolders": {
-    "/home/renato/.nuget/packages/": {}
+    "C:\\Users\\prige\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/Aprendizagem.Dominio.csproj",
+      "projectUniqueName": "C:\\Users\\prige\\aprendizagem\\aprendizagem\\Aprendizagem.Dominio\\Aprendizagem.Dominio.csproj",
       "projectName": "Aprendizagem.Dominio",
-      "projectPath": "/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/Aprendizagem.Dominio.csproj",
-      "packagesPath": "/home/renato/.nuget/packages/",
-      "outputPath": "/home/renato/repos/aprendizagem/Aprendizagem/Aprendizagem.Dominio/obj/",
+      "projectPath": "C:\\Users\\prige\\aprendizagem\\aprendizagem\\Aprendizagem.Dominio\\Aprendizagem.Dominio.csproj",
+      "packagesPath": "C:\\Users\\prige\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\prige\\aprendizagem\\aprendizagem\\Aprendizagem.Dominio\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/renato/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\prige\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -64,7 +64,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/snap/dotnet-sdk/256/sdk/8.0.407/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.418/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
